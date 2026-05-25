@@ -2,7 +2,7 @@
   "name": "ReelCount",
   "short_name": "ReelCount",
   "description": "Track and shame your reel-watching habits with friends",
-  "start_url": "./reelcount.html",
+  "start_url": "/reelcount/",
   "display": "standalone",
   "background_color": "#000000",
   "theme_color": "#0a0a0a",
